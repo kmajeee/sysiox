@@ -10,6 +10,7 @@
     "preview": "vite preview",
     "lint": "eslint .",
     "format": "prettier --write .",
+    "predeploy": "node ./scripts/copy-output.cjs",
     "deploy": "gh-pages -d dist"
   },
   "dependencies": {
